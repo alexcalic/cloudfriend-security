@@ -50,7 +50,7 @@ export function mockerHandle(param: MockerHandleOptions) {
       // 204/304 must not carry a body; res.json would add one and strict clients reject it.
       res.end();
     } else {
-      res.json(result);
+      res.send(result);
     }
   });
 }
